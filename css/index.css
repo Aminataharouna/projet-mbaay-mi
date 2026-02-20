@@ -1,0 +1,59 @@
+.hero {
+
+text-align: center;
+
+padding: 20px;
+
+/* image en background */
+background-image: url("../images/land-o-lakes-inc-DdcWKBbJeEI-unsplash.jpg");
+
+background-size: cover;
+
+background-position: center;
+
+background-repeat: no-repeat;
+
+height: 300px;
+
+color: white;
+
+/* assombrir un peu pour voir le texte */
+display: flex;
+
+flex-direction: column;
+
+justify-content: center;
+
+align-items: center;
+
+border-radius: 10px;
+
+}
+
+/* supprimer l'image HTML si tu utilises background-image */
+.hero img {
+
+display: none;
+
+}
+
+.recent {
+
+padding: 20px;
+
+}
+
+.card {
+
+background: white;
+
+padding: 15px;
+
+margin: 10px;
+
+border-radius: 10px;
+
+box-shadow: 0 0 5px rgba(0,0,0,0.2);
+
+
+}

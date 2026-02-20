@@ -1,0 +1,30 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f7f4;
+}
+
+header{
+background:green;
+padding:15px;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+footer{
+background:green;
+color:white;
+text-align:center;
+padding:10px;
+margin-top:20px;
+}

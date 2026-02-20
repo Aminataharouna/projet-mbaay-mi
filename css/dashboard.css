@@ -1,0 +1,16 @@
+.hero-dashboard{
+background-image:url("../images/agriculture.jpg");
+height:200px;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+.card{
+background:white;
+width:300px;
+margin:auto;
+padding:20px;
+text-align:center;
+}
